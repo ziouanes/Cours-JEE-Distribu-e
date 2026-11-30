@@ -1,0 +1,19 @@
+meta {
+  name: Change course professor
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{baseUrl}}/api/courses/1/professor
+  body: text
+  auth: none
+}
+
+headers {
+  Content-Type: text/uri-list
+}
+
+body:text {
+  http://localhost:8095/api/professors/2
+}

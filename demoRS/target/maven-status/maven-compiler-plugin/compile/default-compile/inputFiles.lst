@@ -1,0 +1,13 @@
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\config\RestConfig.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\DemoRsApplication.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\entities\Course.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\entities\Professor.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\entities\Student.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\projections\CourseFull.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\repositories\CourseRepository.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\repositories\ProfessorRepository.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\repositories\StudentRepository.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\service\IStudentService.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\service\StudentServiceImpl.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\web\ServiceController.java
+C:\Users\HP\Desktop\Cours JEE Distribuée\demoRS\src\main\java\com\example\demors\web\StudentRestController.java

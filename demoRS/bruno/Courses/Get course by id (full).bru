@@ -1,0 +1,11 @@
+meta {
+  name: Get course by id (full)
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/courses/1?projection=full
+  body: none
+  auth: none
+}

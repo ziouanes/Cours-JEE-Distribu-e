@@ -1,0 +1,19 @@
+meta {
+  name: Add student to course
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/api/courses/2/students
+  body: text
+  auth: none
+}
+
+headers {
+  Content-Type: text/uri-list
+}
+
+body:text {
+  http://localhost:8095/api/students/2
+}

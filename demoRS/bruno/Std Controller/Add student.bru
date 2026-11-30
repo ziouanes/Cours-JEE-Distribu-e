@@ -1,0 +1,19 @@
+meta {
+  name: Add student
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/std/add
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "firstNameStudent": "Ali",
+    "lastNameStudent": "Bennani",
+    "dateBirthStudent": "2004-12-23"
+  }
+}

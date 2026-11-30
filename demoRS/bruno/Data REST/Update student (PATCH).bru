@@ -1,0 +1,17 @@
+meta {
+  name: Update student (PATCH)
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/api/students/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "lastNameStudent": "Patched"
+  }
+}

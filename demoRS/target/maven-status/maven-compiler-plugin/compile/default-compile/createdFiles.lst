@@ -1,0 +1,5 @@
+com\example\demors\entities\Student.class
+com\example\demors\repositories\StudentRepository.class
+com\example\demors\web\StudentRestController.class
+com\example\demors\config\RestConfig.class
+com\example\demors\DemoRsApplication.class

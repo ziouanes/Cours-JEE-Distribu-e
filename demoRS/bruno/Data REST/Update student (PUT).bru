@@ -1,0 +1,19 @@
+meta {
+  name: Update student (PUT)
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/api/students/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "firstNameStudent": "Ali",
+    "lastNameStudent": "Alaoui",
+    "dateBirthStudent": "2003-01-15"
+  }
+}

@@ -1,0 +1,11 @@
+meta {
+  name: Remove student from course
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/api/courses/2/students/2
+  body: none
+  auth: none
+}

@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "demoRS Students",
+  "type": "collection",
+  "ignore": ["node_modules", ".git"]
+}

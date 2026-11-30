@@ -1,0 +1,17 @@
+meta {
+  name: Update course (PATCH)
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/api/courses/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "hoursCourse": 45
+  }
+}
